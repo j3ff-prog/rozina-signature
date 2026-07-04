@@ -1,0 +1,109 @@
+{
+  "products": [
+    {
+      "id": "seed-001",
+      "name": "Venetian King Bed Frame",
+      "category": "beds",
+      "description": "Solid mahogany frame with hand-carved headboard detailing. Fits standard king mattress. Available in dark walnut and ebony finishes.",
+      "price": 68000,
+      "oldPrice": 82000,
+      "stock": 5,
+      "image": "",
+      "featured": true,
+      "isNew": false,
+      "createdAt": 1700000000000
+    },
+    {
+      "id": "seed-002",
+      "name": "Oslo Dining Table",
+      "category": "tables",
+      "description": "Minimalist solid oak dining table with tapered legs. Seats 6 comfortably. Dimensions: 180cm x 90cm.",
+      "price": 54000,
+      "oldPrice": null,
+      "stock": 3,
+      "image": "",
+      "featured": true,
+      "isNew": true,
+      "createdAt": 1700100000000
+    },
+    {
+      "id": "seed-003",
+      "name": "Chester Wing Chair",
+      "category": "chairs",
+      "description": "Classic wingback chair upholstered in premium velvet fabric. Solid timber legs. Ideal for living rooms and studies.",
+      "price": 32000,
+      "oldPrice": 38000,
+      "stock": 8,
+      "image": "",
+      "featured": false,
+      "isNew": false,
+      "createdAt": 1700200000000
+    },
+    {
+      "id": "seed-004",
+      "name": "Napoli 3-Seater Sofa",
+      "category": "sofas",
+      "description": "Deep-seated Italian-inspired sofa with feather-blend cushions. Full-grain leather in cognac, charcoal and ivory.",
+      "price": 95000,
+      "oldPrice": null,
+      "stock": 2,
+      "image": "",
+      "featured": true,
+      "isNew": true,
+      "createdAt": 1700300000000
+    },
+    {
+      "id": "seed-005",
+      "name": "Brass Arc Floor Lamp",
+      "category": "accessories",
+      "description": "Mid-century arc floor lamp with brushed brass finish. Adjustable head. 1.8m height. E27 bulb compatible.",
+      "price": 14500,
+      "oldPrice": 18000,
+      "stock": 12,
+      "image": "",
+      "featured": false,
+      "isNew": true,
+      "createdAt": 1700400000000
+    },
+    {
+      "id": "seed-006",
+      "name": "Nordic Coffee Table",
+      "category": "tables",
+      "description": "Low-profile solid pine coffee table with open shelf. Scandi-inspired clean lines. 110cm x 60cm.",
+      "price": 22000,
+      "oldPrice": null,
+      "stock": 6,
+      "image": "",
+      "featured": false,
+      "isNew": false,
+      "createdAt": 1700500000000
+    },
+    {
+      "id": "seed-007",
+      "name": "Executive Office Chair",
+      "category": "chairs",
+      "description": "High-back ergonomic chair with lumbar support, adjustable armrests and breathable mesh back. Max load 120kg.",
+      "price": 28000,
+      "oldPrice": 33000,
+      "stock": 7,
+      "image": "",
+      "featured": false,
+      "isNew": false,
+      "createdAt": 1700600000000
+    },
+    {
+      "id": "seed-008",
+      "name": "Terracotta Ceramic Vase Set",
+      "category": "accessories",
+      "description": "Set of 3 hand-thrown ceramic vases in earthy terracotta glaze. Heights: 15cm, 22cm, 30cm.",
+      "price": 5800,
+      "oldPrice": null,
+      "stock": 20,
+      "image": "",
+      "featured": false,
+      "isNew": true,
+      "createdAt": 1700700000000
+    }
+  ],
+  "orders": []
+}
